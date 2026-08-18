@@ -1,0 +1,40 @@
+{
+  "common": {
+    "appName": "NoteFlow",
+    "save": "ذخیره",
+    "cancel": "لغو",
+    "delete": "حذف",
+    "restore": "بازگردانی",
+    "newPage": "صفحه جدید",
+    "settings": "تنظیمات",
+    "language": "زبان",
+    "theme": "تم",
+    "favorites": "علاقه‌مندی‌ها",
+    "trash": "سطل زباله",
+    "search": "جستجو",
+    "dark": "تیره",
+    "light": "روشن",
+    "system": "سیستم"
+  },
+  "nav": {
+    "workspace": "فضای کاری",
+    "allPages": "همه صفحات",
+    "recent": "اخیراً",
+    "trash": "سطل زباله"
+  },
+  "landing": {
+    "title": "یادداشت‌های خود را به‌صورت آزاد و منظم مدیریت کنید",
+    "subtitle": "یک فضای کاری local-first برای ثبت ایده‌ها، پروژه‌ها و یادداشت‌های شما.",
+    "cta": "شروع کنید",
+    "secondary": "مشاهده پیش‌نمایش"
+  },
+  "settings": {
+    "title": "تنظیمات",
+    "profile": "پروفایل",
+    "displayName": "نام نمایشی",
+    "appearance": "ظاهر",
+    "languageLabel": "انتخاب زبان",
+    "data": "داده‌ها",
+    "clearWorkspace": "پاک کردن فضای کاری"
+  }
+}

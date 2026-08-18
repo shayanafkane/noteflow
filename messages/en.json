@@ -1,0 +1,40 @@
+{
+  "common": {
+    "appName": "NoteFlow",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "restore": "Restore",
+    "newPage": "New page",
+    "settings": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "favorites": "Favorites",
+    "trash": "Trash",
+    "search": "Search",
+    "dark": "Dark",
+    "light": "Light",
+    "system": "System"
+  },
+  "nav": {
+    "workspace": "Workspace",
+    "allPages": "All pages",
+    "recent": "Recent",
+    "trash": "Trash"
+  },
+  "landing": {
+    "title": "Capture and organize your notes without friction",
+    "subtitle": "A local-first workspace for ideas, projects, and personal knowledge.",
+    "cta": "Get started",
+    "secondary": "View demo"
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "displayName": "Display name",
+    "appearance": "Appearance",
+    "languageLabel": "Select language",
+    "data": "Data",
+    "clearWorkspace": "Clear workspace"
+  }
+}
